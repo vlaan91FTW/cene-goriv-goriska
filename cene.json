@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:05:27+00:00",
+  "updated": "2026-12-07T16:31:39+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -325,7 +325,7 @@
         "dizel": 1.884,
         "95": 1.643,
         "100": 1.958,
-        "lpg": 1.208
+        "lpg": 1.198
       }
     },
     {
