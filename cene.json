@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:43:05+00:00",
+  "updated": "2026-12-16T00:51:18+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -178,9 +178,9 @@
       "hours": "Ni podatka",
       "mapsUrl": "https://maps.google.com/?q=SHELL+AJŠEVICA+Loke+40,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
-        "100": 1.869,
+        "dizel": 1.689,
+        "95": 1.544,
+        "100": 1.889,
         "lpg": null
       }
     },
@@ -194,7 +194,7 @@
       "hours": "24 ur - črpalka brez osebja",
       "mapsUrl": "https://maps.google.com/?q=SHELL+VRTOJBA+IC+POLJE,+Slovenija",
       "prices": {
-        "dizel": 1.669,
+        "dizel": 1.689,
         "95": null,
         "100": null,
         "lpg": null
