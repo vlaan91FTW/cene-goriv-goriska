@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:51:18+00:00",
+  "updated": "2026-12-16T15:43:24+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -18,8 +18,8 @@
       "hours": "06:00-23:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+NOVA+GORICA+-+VOJKOVA+VZHOD+VOJKOVA+CESTA+51,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -34,8 +34,8 @@
       "hours": "Pon-Pet 07:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+NOVA+GORICA+-+VOJKOVA+ZAHOD+VOJKOVA+CESTA+52,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -50,8 +50,8 @@
       "hours": "Pon-Pet 06:00-21:00 · drugače 07:00-21:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+NOVA+GORICA+-+GRČNA+VOJKOVA+CESTA+68,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -66,8 +66,8 @@
       "hours": "Pon-Pet 07:00-20:00 · drugače 08:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+SOLKAN+CESTA+IX.+KORPUSA+67,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -82,8 +82,8 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=PETROL+ROŽNA+DOLINA+VIPAVSKA+CESTA+3A,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": 0.995
       }
@@ -98,9 +98,9 @@
       "hours": "Pon-Sob 06:00-22:00 · drugače 07:00-21:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ROŽNA+DOLINA+SEVER+Angela+Besednjaka+8,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
-        "100": 1.854,
+        "dizel": 1.678,
+        "95": 1.532,
+        "100": 1.863,
         "lpg": null
       }
     },
@@ -114,9 +114,9 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ROŽNA+DOLINA+ULICA+ANGELA+BESEDNJAKA+8A,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
-        "100": 1.854,
+        "dizel": 1.678,
+        "95": 1.532,
+        "100": 1.863,
         "lpg": 1.149
       }
     },
@@ -130,8 +130,8 @@
       "hours": "Pon-Pet 07:00-20:00 · drugače 08:00-18:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+ŠEMPETER+PRI+GORICI+-+PREKOMORSKIH+BRIGAD+CESTA+PREKOMORSKIH+BRIGAD+64A,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -146,8 +146,8 @@
       "hours": "Pon-Pet 07:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+ŠEMPETER+PRI+GORICI+-+PADLIH+BORCEV+ULICA+PADLIH+BORCEV+2,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -162,8 +162,8 @@
       "hours": "Pon-Pet 06:00-21:00 · drugače 08:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+AJŠEVICA+AJŠEVICA+19,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": 0.995
       }
@@ -210,9 +210,9 @@
       "hours": "06:00-22:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+VRTOJBA+Polje+6,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
-        "100": 1.854,
+        "dizel": 1.678,
+        "95": 1.532,
+        "100": 1.863,
         "lpg": null
       }
     },
@@ -226,7 +226,7 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+TRUCK+VRTOJBA+Polje+10,+Slovenija",
       "prices": {
-        "dizel": 1.669,
+        "dizel": 1.678,
         "95": null,
         "100": null,
         "lpg": null
@@ -258,8 +258,8 @@
       "hours": "Pon-Pet 07:00-21:00 · drugače 08:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+MIREN+MIREN+13D,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": 1.844,
         "lpg": null
       }
@@ -274,8 +274,8 @@
       "hours": "Pon-Pet 07:00-19:00 · drugače 08:00-19:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+ŠEMPAS+ŠEMPAS+161A,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
+        "dizel": 1.678,
+        "95": 1.532,
         "100": null,
         "lpg": null
       }
@@ -290,9 +290,9 @@
       "hours": "Pon-Sob 06:00-21:00 · drugače 08:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+VIPOLŽE+Vipolže+6b,+Slovenija",
       "prices": {
-        "dizel": 1.669,
-        "95": 1.523,
-        "100": 1.854,
+        "dizel": 1.678,
+        "95": 1.532,
+        "100": 1.863,
         "lpg": null
       }
     },
@@ -354,9 +354,9 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ŠEMPAS+Šempas+160b,+Slovenija",
       "prices": {
-        "dizel": 1.809,
-        "95": 1.663,
-        "100": 1.994,
+        "dizel": 1.818,
+        "95": 1.672,
+        "100": 2.003,
         "lpg": 1.196
       }
     }
