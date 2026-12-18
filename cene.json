@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:21:17+00:00",
+  "updated": "2026-12-18T10:53:20+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -306,9 +306,9 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=PETROL+VRTOJBA+AC+-+SEVER+MEDNARODNI+PREHOD+1A,+Slovenija",
       "prices": {
-        "dizel": 1.877,
-        "95": 1.76,
-        "100": 2.035,
+        "dizel": 1.907,
+        "95": 1.79,
+        "100": 2.065,
         "lpg": null
       }
     },
@@ -322,10 +322,10 @@
       "hours": "Pon-Pet 06:00-23:00 · drugače 08:00-21:00",
       "mapsUrl": "https://maps.google.com/?q=PETROL+VRTOJBA+AC+-+JUG+MEDNARODNI+PREHOD+4A,+Slovenija",
       "prices": {
-        "dizel": 1.877,
-        "95": 1.76,
-        "100": 2.035,
-        "lpg": 1.045
+        "dizel": 1.887,
+        "95": 1.77,
+        "100": 2.065,
+        "lpg": 1.055
       }
     },
     {
@@ -338,9 +338,9 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=PETROL+ŠEMPAS+AC+-+JUG+ŠEMPAS+160C,+Slovenija",
       "prices": {
-        "dizel": 1.877,
-        "95": 1.76,
-        "100": 2.035,
+        "dizel": 1.887,
+        "95": 1.77,
+        "100": 2.065,
         "lpg": null
       }
     },
@@ -354,9 +354,9 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ŠEMPAS+Šempas+160b,+Slovenija",
       "prices": {
-        "dizel": 1.818,
-        "95": 1.672,
-        "100": 2.003,
+        "dizel": 1.888,
+        "95": 1.742,
+        "100": 2.073,
         "lpg": 1.043
       }
     }
