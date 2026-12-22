@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:51:30+00:00",
+  "updated": "2026-12-22T12:20:17+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -98,7 +98,7 @@
       "hours": "Pon-Sob 06:00-22:00 · drugače 07:00-21:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ROŽNA+DOLINA+SEVER+Angela+Besednjaka+8,+Slovenija",
       "prices": {
-        "dizel": 1.678,
+        "dizel": 1.657,
         "95": 1.532,
         "100": 1.863,
         "lpg": null
@@ -114,7 +114,7 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ROŽNA+DOLINA+ULICA+ANGELA+BESEDNJAKA+8A,+Slovenija",
       "prices": {
-        "dizel": 1.678,
+        "dizel": 1.657,
         "95": 1.532,
         "100": 1.863,
         "lpg": 0.993
@@ -210,7 +210,7 @@
       "hours": "06:00-22:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+VRTOJBA+Polje+6,+Slovenija",
       "prices": {
-        "dizel": 1.678,
+        "dizel": 1.657,
         "95": 1.532,
         "100": 1.863,
         "lpg": null
@@ -226,7 +226,7 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+TRUCK+VRTOJBA+Polje+10,+Slovenija",
       "prices": {
-        "dizel": 1.678,
+        "dizel": 1.657,
         "95": null,
         "100": null,
         "lpg": null
@@ -290,7 +290,7 @@
       "hours": "Pon-Sob 06:00-21:00 · drugače 08:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+VIPOLŽE+Vipolže+6b,+Slovenija",
       "prices": {
-        "dizel": 1.678,
+        "dizel": 1.657,
         "95": 1.532,
         "100": 1.863,
         "lpg": null
@@ -354,7 +354,7 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ŠEMPAS+Šempas+160b,+Slovenija",
       "prices": {
-        "dizel": 1.818,
+        "dizel": 1.797,
         "95": 1.672,
         "100": 2.003,
         "lpg": 1.043
