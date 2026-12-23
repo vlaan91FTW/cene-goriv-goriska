@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:20:17+00:00",
+  "updated": "2026-12-23T11:56:00+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -242,7 +242,7 @@
       "hours": "00:00 - 24:00 (Non-stop)",
       "mapsUrl": "https://maps.google.com/?q=PRUNK+OIL+Mednarodni+prehod+1a,+Slovenija",
       "prices": {
-        "dizel": 1.669,
+        "dizel": 1.666,
         "95": null,
         "100": null,
         "lpg": null
