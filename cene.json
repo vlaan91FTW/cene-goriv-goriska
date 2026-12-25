@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:00:42+00:00",
+  "updated": "2026-12-25T11:52:56+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -325,7 +325,7 @@
         "dizel": 1.835,
         "95": 1.739,
         "100": 2.023,
-        "lpg": 1.045
+        "lpg": 1.055
       }
     },
     {
@@ -354,9 +354,9 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ŠEMPAS+Šempas+160b,+Slovenija",
       "prices": {
-        "dizel": 1.797,
-        "95": 1.672,
-        "100": 2.003,
+        "dizel": 1.867,
+        "95": 1.742,
+        "100": 2.073,
         "lpg": 1.043
       }
     }
