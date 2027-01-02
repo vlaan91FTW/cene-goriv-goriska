@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:19:08+00:00",
+  "updated": "2027-01-02T11:51:07+00:00",
   "source": "goriva.si (državni portal)",
   "center": {
     "name": "Nova Gorica",
@@ -98,8 +98,8 @@
       "hours": "Pon-Sob 06:00-22:00 · drugače 07:00-21:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ROŽNA+DOLINA+SEVER+Angela+Besednjaka+8,+Slovenija",
       "prices": {
-        "dizel": 1.69,
-        "95": 1.565,
+        "dizel": 1.725,
+        "95": 1.579,
         "100": 1.896,
         "lpg": null
       }
@@ -114,8 +114,8 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ROŽNA+DOLINA+ULICA+ANGELA+BESEDNJAKA+8A,+Slovenija",
       "prices": {
-        "dizel": 1.69,
-        "95": 1.565,
+        "dizel": 1.725,
+        "95": 1.579,
         "100": 1.896,
         "lpg": 0.993
       }
@@ -210,8 +210,8 @@
       "hours": "06:00-22:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+VRTOJBA+Polje+6,+Slovenija",
       "prices": {
-        "dizel": 1.69,
-        "95": 1.565,
+        "dizel": 1.725,
+        "95": 1.579,
         "100": 1.896,
         "lpg": null
       }
@@ -226,7 +226,7 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+TRUCK+VRTOJBA+Polje+10,+Slovenija",
       "prices": {
-        "dizel": 1.69,
+        "dizel": 1.725,
         "95": null,
         "100": null,
         "lpg": null
@@ -290,8 +290,8 @@
       "hours": "Pon-Sob 06:00-21:00 · drugače 08:00-20:00",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+VIPOLŽE+Vipolže+6b,+Slovenija",
       "prices": {
-        "dizel": 1.69,
-        "95": 1.565,
+        "dizel": 1.725,
+        "95": 1.579,
         "100": 1.896,
         "lpg": null
       }
@@ -354,8 +354,8 @@
       "hours": "00:00-23:59",
       "mapsUrl": "https://maps.google.com/?q=BS+MOL+ŠEMPAS+Šempas+160b,+Slovenija",
       "prices": {
-        "dizel": 1.9,
-        "95": 1.775,
+        "dizel": 1.935,
+        "95": 1.789,
         "100": 2.106,
         "lpg": 1.043
       }
